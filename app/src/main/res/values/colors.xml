@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="blue">#0000FF</color>
+    <color name="green">#66FF99</color>
+    <color name="red">#FF0000</color>
+    <color name="yellow">#FFFF00</color>
+    <color name="gray">#777777</color>
+
+
+    <color name="holo_blue_light">#ff33b5e5</color>
+    <color name="holo_green_light">#ff99cc00</color>
+    <color name="holo_red_light">#ffff4444</color>
+    <color name="holo_orange_light">#ffffbb33</color>
+
+    <color name="holo_blue_dark">#ff0099cc</color>
+    <color name="holo_green_dark">#ff669900</color>
+    <color name="holo_red_dark">#ffcc0000</color>
+    <color name="holo_orange_dark">#ffff8800</color>
+
+    <color name="darker_gray">#ffaaaaaa</color>
+    <!-- Màu gradient cho header -->
+    <color name="gradient_start">#4F46E5</color>
+    <color name="gradient_end">#7C3AED</color>
+    <color name="status_vacant">#90EE90</color>
+    <color name="status_booked">#FFD700</color>
+    <color name="status_checked_in">#FFA07A</color>
+    <color name="status_maintenance">#C0C0C0</color>
+    <!-- Màu phụ -->
+    <color name="light_gray">#F5F5F5</color>
+    <color name="border_gray">#E5E5E5</color>
+    <color name="status_pending">#FEF3C7</color>
+    <color name="status_pending_text">#92400E</color>
+    <color name="status_confirmed">#D1FAE5</color>
+    <color name="status_confirmed_text">#065F46</color>
+    <color name="status_active">#DBEAFE</color>
+    <color name="status_active_text">#1E40AF</color>
+    <color name="status_completed">#E9D5FF</color>
+    <color name="status_completed_text">#6B21A8</color>
+    <color name="primary_blue">#4F46E5</color>
+    <color name="background_light">#F8FAFC</color>
+    <color name="surface_light">#F1F5F9</color>
+    <color name="surface_variant">#E2E8F0</color>
+    <color name="text_primary">#1E293B</color>
+    <color name="text_secondary">#64748B</color>
+    <color name="border_light">#E2E8F0</color>
+</resources>
